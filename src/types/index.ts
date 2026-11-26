@@ -98,6 +98,7 @@ export interface Certification {
   credentialId?: string;
   verificationUrl?: string;
   certificateImage?: ImageAsset;
+  viewUrl?: string;
 }
 
 export interface NavItem {

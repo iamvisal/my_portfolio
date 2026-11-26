@@ -22,7 +22,7 @@ export const academicBackground: AcademicRecord[] = [
     period: "2023 - Present",
     status: "Year 4 / S2",
     summary:
-      "Software Engineering, Web/Mobile Application, and Computer Networks.",
+      "Software Development Life Cycle, Web/Mobile Application, and Computer Security.",
     institutionLogo: {
       src: "/images/organizations/aeu-logo.png",
       alt: "Asia Euro University (AEU) logo",

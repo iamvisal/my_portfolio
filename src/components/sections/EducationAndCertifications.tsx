@@ -66,10 +66,10 @@ export function EducationAndCertifications() {
           </Reveal>
 
           {certifications.length > 0 ? (
-            <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {certifications.map((certification, index) => (
                 <li key={certification.id} className="h-full">
-                  <Reveal delay={(index % 4) * 0.05} className="h-full">
+                  <Reveal delay={(index % 3) * 0.05} className="h-full">
                     <CertificationCard certification={certification} />
                   </Reveal>
                 </li>
