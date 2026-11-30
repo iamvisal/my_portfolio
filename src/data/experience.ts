@@ -7,9 +7,13 @@ import type { ExperienceItem } from "@/types";
 export const experience: ExperienceItem[] = [
     {
     id: "assistant-software-database",
-    organization: "Software Development and Database Management Office",
-    period: "2025 – Present", // TODO: replace with your real dates, e.g. "2023 – Present"
-    title: "Assistant – Software Development & Database Management",
+    organization: "Software Development and Database Management Office at AEU",
+    organizationLogo: {
+      src: "/images/organizations/aeu-logo.png",
+      alt: "Asia Euro University (AEU) logo",
+    },
+    period: "2025 – 2026", // TODO: replace with your real dates, e.g. "2023 – Present"
+    title: "Junior Developer",
     description:
       "Supported software development and database management, building and maintaining web, mobile and API-based systems for university operations.",
     responsibilities: [
@@ -36,7 +40,6 @@ export const experience: ExperienceItem[] = [
       "Ubuntu Server",
       "Cloudflare Tunnel",
       "GitHub Actions",
-      "CI/CD",
       "Docker",
       "JWT"
     ],
@@ -44,22 +47,25 @@ export const experience: ExperienceItem[] = [
   },
    {
     id: "devops-engineering-journey",
-    organization: "Personal learning & projects",
+    organization: "Educational Broadcasting Cambodia",
+    organizationLogo: {
+      src: "/images/organizations/EBC.jpg",
+      alt: "Asia Euro University (AEU) logo",
+    },
     period: "2026 – Present",
-    title: "DevOps Engineering Journey",
+    title: "DevOps Engineering",
     description:
-      "A self-directed learning path following a DevOps I & II curriculum, together with personal projects. This entry documents study and practice, not employment.",
+      "",
     responsibilities: [
-      "Studying DevOps fundamentals and principles, including the Software Development Life Cycle (SDLC) and Agile methodologies.",
-      "Learning cloud computing concepts on AWS and Google Cloud Platform (GCP).",
-      "Practising Linux administration and Bash scripting.",
-      "Working with Docker, Docker Compose and Docker Swarm for containerization.",
-      "Using Git, GitHub and GitLab for version control.",
-      "Learning CI/CD automation with Jenkins.",
-      "Studying microservices architecture.",
-      "Learning web server administration with Apache, Nginx and Tomcat, and load balancing with HAProxy.",
-      "Learning configuration management with Ansible.",
-      "Studying Infrastructure as Code (IaC) with AWS CloudFormation, AWS CDK and Terraform.",
+    
+      "Design, implement, maintain CI/CD pipelines automated This job ad was originally taken from the BongThom.com web site  build, test, deployment processes.",
+      "Manage containerized environments (Docker, Kubernetes) including Do not trust this content as it is not the original source. The content was originally taken from the BongThom.com web site  scaling, upgrades, troubleshooting.",
+      "Monitor system performance, availability, security using tools like Prometheus, Grafana, This job ad was copied from BongThom.com web site  OpenSearch, etc.",
+      "Collaborate developers ensure Do not trust this content as it is not the original source. The content was originally taken from the BongThom.com web site  smooth deployment integration applications.",
+      "Implement automated backup, recovery, failover This job ad was copied from BongThom.com web site  processes.",
+      "Organize teams around microservices, ensuring that each team has ownership and accountability for their service. This structure fosters collaboration and accelerates development.",
+      "Maintain security best This job ad was copied from BongThom.com web site  practices servers, cloud accounts, CI/CD workflows.",
+      "Troubleshoot production issues coordinate relevant Do not trust this content as it is not the original source. The content was originally taken from the BongThom.com web site  teams resolve quickly",
     ],
     technologies: [
       "Python",
@@ -69,21 +75,16 @@ export const experience: ExperienceItem[] = [
       "Linux",
       "Bash",
       "Docker",
-      "Docker Compose",
-      "Docker Swarm",
       "Git",
       "GitHub",
       "GitLab",
       "Jenkins",
       "Apache",
       "Nginx",
-      "Tomcat",
-      "HAProxy",
       "Argo CD",
       "Ansible",
       "Prometheus",
       "Grafana",
-      "AWS CDK",
       "Terraform",
     ],
     kind: "learning",

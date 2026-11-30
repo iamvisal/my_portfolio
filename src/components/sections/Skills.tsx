@@ -4,6 +4,7 @@ import { Reveal } from "@/components/animations/Reveal";
 import { Badge } from "@/components/ui/Badge";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { TechIcon } from "@/components/ui/TechIcon";
 import { getSectionNumber } from "@/data/navigation";
 import { skillGroups } from "@/data/skills";
 import type { SkillCategoryId } from "@/types";
@@ -42,7 +43,10 @@ export function Skills() {
                 <ul className="mt-5 flex flex-wrap gap-2">
                   {group.skills.map((skill) => (
                     <li key={skill}>
-                      <Badge>{skill}</Badge>
+                      <Badge className="rounded-control px-3 py-1.5 text-sm">
+                        <TechIcon name={skill} />
+                        {skill}
+                      </Badge>
                     </li>
                   ))}
                 </ul>

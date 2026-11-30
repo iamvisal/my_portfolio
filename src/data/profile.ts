@@ -3,11 +3,11 @@ import type { Profile, SocialLinkConfig } from "@/types";
 export const profile: Profile = {
   name: "Sor Visal",
   brand: "SOR VISAL",
-  role: "Backend & DevOps Engineer",
+  role: "DevOps Engineer",
   location: "Phnom Penh, Cambodia",
-  headline: "Backend & DevOps Engineer",
+  headline: "DevOps Engineer",
   summary:
-    "A software developer transitioning toward DevOps Engineering, with experience in C#, ASP.NET Core, EF Core, ORM, Laravel, backend development, Linux server administration, Docker, and CI/CD automation. Knowledge of Application Security and Secure SDLC, with an interest in building secure, reliable, and maintainable software systems.",
+    "DevOps engineer with a backend development background. I care about secure, reliable and maintainable systems, with experience in CI/CD automation, Linux administration and Secure SDLC practices.",
   education: {
     school: "Asia Euro University (AEU)",
     degree: "Bachelor's Degree", // TODO: confirm your degree level
@@ -16,10 +16,15 @@ export const profile: Profile = {
   // TODO: add your real contact details.
   email: undefined,
   photo: {
-    src: "/images/visalsor.png",
-    alt: "Portrait of Sor Visal",
+    src: "/images/viksalsor.png",
+    alt: "Visalsor Profile",
   },
-  socials: [
+
+  transparentPhoto: {
+    src: "/images/myboy.jpg",
+    alt: "Visalsor Cartoon Profile",
+  },
+    socials: [
     // { label: "GitHub", href: "https://github.com/your-username" },
   ],
   // Served from public/resume/My CV.pdf (space URL-encoded).

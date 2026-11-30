@@ -1,5 +1,6 @@
 import { Badge } from "@/components/ui/Badge";
 import { GithubIcon } from "@/components/ui/GithubIcon";
+import { TechIcon } from "@/components/ui/TechIcon";
 import type { Project } from "@/types";
 
 export function ProjectCard({ project }: { project: Project }) {
@@ -29,7 +30,10 @@ export function ProjectCard({ project }: { project: Project }) {
         <ul className="mt-5 flex flex-wrap gap-2" aria-label="Technologies">
           {project.technologies.map((tech) => (
             <li key={tech}>
-              <Badge>{tech}</Badge>
+              <Badge>
+                <TechIcon name={tech} />
+                {tech}
+              </Badge>
             </li>
           ))}
         </ul>

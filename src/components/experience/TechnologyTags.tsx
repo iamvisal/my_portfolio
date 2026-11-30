@@ -2,6 +2,7 @@
 
 import { motion, useReducedMotion } from "motion/react";
 import { Badge } from "@/components/ui/Badge";
+import { TechIcon } from "@/components/ui/TechIcon";
 
 const listVariants = {
   hidden: {},
@@ -34,7 +35,10 @@ export function TechnologyTags({ technologies }: { technologies: string[] }) {
             variants={reduceMotion ? undefined : itemVariants}
             transition={{ duration: 0.35, ease: "easeOut" }}
           >
-            <Badge>{technology}</Badge>
+            <Badge>
+              <TechIcon name={technology} />
+              {technology}
+            </Badge>
           </motion.li>
         ))}
       </motion.ul>

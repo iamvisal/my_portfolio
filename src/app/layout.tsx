@@ -21,7 +21,7 @@ const plexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
-const siteTitle = `${profile.name} — ${profile.role}`;
+const siteTitle = `${profile.name} - ${profile.role}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

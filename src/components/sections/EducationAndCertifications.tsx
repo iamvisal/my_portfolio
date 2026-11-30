@@ -49,7 +49,7 @@ export function EducationAndCertifications() {
           </ul>
         </section>
 
-        <section aria-labelledby="certifications-heading">
+        {/* <section aria-labelledby="certifications-heading">
           <Reveal>
             <h3
               id="certifications-heading"
@@ -78,7 +78,7 @@ export function EducationAndCertifications() {
           ) : (
             <CertificationsEmptyState />
           )}
-        </section>
+        </section> */}
       </div>
     </Section>
   );

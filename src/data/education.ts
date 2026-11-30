@@ -28,4 +28,17 @@ export const academicBackground: AcademicRecord[] = [
       alt: "Asia Euro University (AEU) logo",
     },
   },
+  {
+    id: "istad",
+    institution: "Institute of Science and Technology Advanced Development",
+    degree: "IT Profesional",
+    period: "Graduated",
+    status: "Path-Time",
+    summary:
+      "DevOps engineering unites development and operations teams through collaboration, automation, and continuous delivery.",
+    institutionLogo: {
+      src: "/images/organizations/istad.png",
+      alt: "Asia Euro University (AEU) logo",
+    },
+  },
 ];

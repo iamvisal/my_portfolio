@@ -33,6 +33,8 @@ export interface Profile {
   education: Education;
   email?: string;
   photo?: ImageAsset;
+  /** Optional cutout portrait with a transparent background for the layered hero visual. */
+  transparentPhoto?: ImageAsset;
   socials: SocialLink[];
   resumePath: string;
   siteUrl: string;

@@ -58,7 +58,7 @@ export function ExperienceEntry({ item, index }: ExperienceEntryProps) {
               <p className="text-sm font-medium text-accent">{item.organization}</p>
               {item.location && <p className="mt-0.5 text-sm text-muted">{item.location}</p>}
                           <p className="mt-0.5 text-sm text-muted">
-                {item.kind === "learning" ? "Researcher" : "Full-time employee"}
+                {item.kind === "learning" ? "Full-time" : "Full-time"}
               </p>
             </div>
           </div>
