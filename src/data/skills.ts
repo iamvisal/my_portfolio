@@ -4,7 +4,7 @@ export const skillGroups: SkillGroup[] = [
     {
     id: "frontend",
     title: "Frontend",
-    skills: ["HTML","CSS","JavaScript","React", "Next.js", "TypeScript", "Tailwind CSS"],
+    skills: ["HTML","CSS","JavaScript", "Next.js", "TypeScript", "Tailwind CSS"],
   },
     {
     id: "devops",
