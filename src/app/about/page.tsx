@@ -7,7 +7,7 @@ import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createPageMetadata({
   title: "About",
-  description: profile.summary,
+  description: `About ${profile.name}, a ${profile.role} with a backend development background in ${profile.location}.`,
   path: "/about",
   keywords: ["Backend Engineer", "DevOps Engineer", profile.location],
 });

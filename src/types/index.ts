@@ -30,6 +30,7 @@ export interface Profile {
   location: string;
   headline: string;
   summary: string;
+  seoDescription?: string;
   education: Education;
   email?: string;
   photo?: ImageAsset;

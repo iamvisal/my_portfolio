@@ -8,6 +8,8 @@ export const profile: Profile = {
   headline: "DevOps Engineer",
   summary:
     "DevOps engineer with a backend development background. I care about secure, reliable and maintainable systems, with experience in CI/CD automation, Linux administration and Secure SDLC practices.",
+  seoDescription:
+    "Sor Visal, DevOps and Full Stack Engineer in Phnom Penh, Cambodia. Docker, Linux and CI/CD automation.",
   education: {
     school: "Asia Euro University (AEU)",
     degree: "Bachelor's Degree", // TODO: confirm your degree level

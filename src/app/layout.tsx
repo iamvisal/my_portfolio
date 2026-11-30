@@ -13,7 +13,7 @@ const plexSans = IBM_Plex_Sans({
   weight: ["400", "500", "600", "700"],
   display: "swap",
 });
-
+  
 const plexMono = IBM_Plex_Mono({
   variable: "--font-plex-mono",
   subsets: ["latin"],
@@ -21,7 +21,8 @@ const plexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
-const siteTitle = `${profile.name} - ${profile.role}`;
+const siteTitle = `${profile.name} | ${profile.role} in Phnom Penh`;
+const siteDescription = profile.seoDescription ?? profile.summary;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -29,7 +30,21 @@ export const metadata: Metadata = {
     default: siteTitle,
     template: `%s | ${profile.name}`,
   },
-  description: profile.summary,
+  description: siteDescription,
+  keywords: [
+    "Sor Visal",
+    "SorVisal",
+    "DevOps Engineer",
+    "Full Stack Developer",
+    "DevOps Engineer Cambodia",
+    "Full Stack Developer Phnom Penh",
+    "CI/CD",
+    "Docker",
+    "Linux",
+    "Cambodia",
+    "Phnom Penh",
+  ],
+  // verification: { google: "your-verification-code" },
   applicationName: profile.brand,
   authors: [{ name: profile.name, url: siteUrl }],
   creator: profile.name,
@@ -41,12 +56,12 @@ export const metadata: Metadata = {
     url: "/",
     siteName: profile.brand,
     title: siteTitle,
-    description: profile.summary,
+    description: siteDescription,
   },
   twitter: {
     card: "summary_large_image",
     title: siteTitle,
-    description: profile.summary,
+    description: siteDescription,
   },
   robots: {
     index: true,
@@ -77,10 +92,11 @@ const personJsonLd = {
   name: profile.name,
   url: siteUrl,
   jobTitle: profile.role,
-  description: profile.summary,
+  description: siteDescription,
   address: {
     "@type": "PostalAddress",
-    addressCountry: profile.location,
+    addressLocality: "Phnom Penh",
+    addressCountry: "KH",
   },
   alumniOf: {
     "@type": "CollegeOrUniversity",
@@ -92,6 +108,16 @@ const personJsonLd = {
 };
 
 const personJsonLdString = JSON.stringify(personJsonLd).replace(/</g, "\\u003c");
+
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: profile.name,
+  alternateName: ["SorVisal", "Sor Visal Portfolio"],
+  url: siteUrl,
+};
+
+const websiteJsonLdString = JSON.stringify(websiteJsonLd).replace(/</g, "\\u003c");
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -110,6 +136,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: personJsonLdString }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: websiteJsonLdString }}
         />
 
         <Navbar />
