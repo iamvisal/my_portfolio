@@ -16,12 +16,6 @@ import { cn } from "@/lib/utils";
 
 const sectionIds = navbarItems.map((item) => item.sectionId);
 const MENU_ID = "mobile-menu";
-const brandInitials = profile.name
-  .split(/\s+/)
-  .map((word) => word[0])
-  .join("")
-  .slice(0, 2)
-  .toUpperCase();
 
 type NavbarSocialPlatform = "github" | "linkedin";
 type NavbarSocialLink = SocialLinkConfig & { platform: NavbarSocialPlatform };
